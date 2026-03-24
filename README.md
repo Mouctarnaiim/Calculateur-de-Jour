@@ -1,5 +1,4 @@
 # Calculateur-de-Jour
-# Affichez la date actuelle. calculez ensuite la date exacte qu'il sera dans 100 jour et 10h en utilisant datetime.timedelta
 from datetime import datetime, timedelta
 
 # Obtenir la date et l'heure actuelles
